@@ -59,8 +59,8 @@ if (contactForm) {
     const status = contactForm.querySelector("[data-form-status]");
     const recipient = contactForm.dataset.recipient;
 
-    if (!recipient || recipient === "jnayehachref2004@gmail.com") {
-      status.textContent = "votre email a ete envoyer avec succes";
+    if (!recipient) {
+      status.textContent = "Impossible de préparer l’e-mail : adresse destinataire non configurée.";
       return;
     }
 
